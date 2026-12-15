@@ -1,1 +1,1 @@
-# hakaton-project
+CREATIVE JAMOSINING lifes-one-true-choice LOYIHASI
